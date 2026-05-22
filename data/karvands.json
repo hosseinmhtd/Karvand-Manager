@@ -1,0 +1,42 @@
+{
+  "bootcamp": {
+    "name": "Karvand",
+    "year": 2026
+  },
+  "karvands": [
+    {
+      "id": "c12ee3d4",
+      "name": "kian",
+      "email": "kian,mail",
+      "city": "shiraz",
+      "education": {
+        "level": "10",
+        "field": "12"
+      },
+      "skills": [
+        {
+          "name": "lll",
+          "level": "50",
+          "score": 60.0
+        }
+      ]
+    },
+    {
+      "id": "810b0b30",
+      "name": "8",
+      "email": "",
+      "city": "",
+      "education": {
+        "level": "",
+        "field": ""
+      },
+      "skills": [
+        {
+          "name": "",
+          "level": "",
+          "score": 99.0
+        }
+      ]
+    }
+  ]
+}
